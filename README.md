@@ -1,5 +1,7 @@
 # Quiz Live
 
+**Des quiz en direct, depuis un simple code ou QR code.**
+
 Plateforme de quiz en direct, autonome, construite avec **Next.js 14 (App Router)**, **TypeScript**, **Tailwind CSS** et **Supabase** (PostgreSQL + Realtime).
 
 Crée un quiz côté admin, partage un code à 6 caractères ou un QR Code, et lance la partie. Les participants jouent en temps réel depuis leur mobile, voient le classement final et reçoivent des confettis s'ils montent sur le podium.
