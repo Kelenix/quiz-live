@@ -7,3 +7,11 @@ out
 .DS_Store
 *.log
 .vercel
+
+# Fichiers générés
+__pycache__/
+*.pyc
+*.tsbuildinfo
+_tmp_gen/
+.tmp_gen/
+_work/
